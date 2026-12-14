@@ -1,0 +1,46 @@
+# GitHub 域名规则集 (Surge RULE-SET)
+# 来源: v2fly/domain-list-community + Loyalsoldier/surge-rules
+# 更新: 2026-12-14
+
+github.com
+github.io
+githubapp.com
+githubassets.com
+githubusercontent.com
+githubsupport.com
+githubstatus.com
+github.dev
+github.community
+github.blog
+github.career
+github.ai
+githubcopilot.com
+githubhackathon.com
+githubnext.com
+githubpreview.dev
+githubuniverse.com
+githubhelp.com
+myoctocat.com
+octocaptcha.com
+opensource.guide
+repo.new
+thegithubshop.com
+dependabot.com
+gh.io
+ghcr.io
+ghe.com
+git.io
+github1s.com
+rawgithub.com
+api.github.com
+github-api.arkoselabs.com
+copilot-proxy.githubusercontent.com
+copilot-workspace.githubnext.com
+copilot-telemetry.githubusercontent.com
+copilot-telemetry-service.githubusercontent.com
+github-cloud.s3.amazonaws.com
+github-production-release-asset-2e65be.s3.amazonaws.com
+github-production-repository-file-5c1aeb.s3.amazonaws.com
+github-production-repository-image-32fea6.s3.amazonaws.com
+github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
+github-production-user-asset-6210df.s3.amazonaws.com
